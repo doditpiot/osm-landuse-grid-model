@@ -1,0 +1,4 @@
+min_x=978642.0454128844
+min_y=6711451.268749816
+occupied_cells=111119
+cell_size=25

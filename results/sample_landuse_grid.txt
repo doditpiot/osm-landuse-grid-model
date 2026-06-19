@@ -1,0 +1,146 @@
+985144.2165174035,6719026.383851665,145,25
+0,0,residential,0.381287
+0,1,residential,0.432441
+0,2,residential,0.480475
+0,3,residential,0.528217
+0,4,residential,0.004694
+0,8,industry,0.082172
+0,9,industry,0.816716
+0,10,industry,0.864750
+0,11,industry,0.912785
+0,12,industry,0.960819
+0,13,industry,0.337315
+1,0,residential,0.958666
+1,1,residential,1.000000
+1,2,residential,1.000000
+1,3,residential,1.000000
+1,4,residential,0.045256
+1,8,industry,0.061057
+1,9,industry,1.000000
+1,10,industry,1.000000
+1,11,industry,1.000000
+1,12,industry,1.000000
+1,13,industry,0.387750
+2,0,residential,0.910626
+2,1,residential,1.000000
+2,2,residential,1.000000
+2,3,residential,1.000000
+2,4,residential,0.093297
+2,8,industry,0.014276
+2,9,industry,0.998740
+2,10,industry,1.000000
+2,11,industry,1.000000
+2,12,industry,1.000000
+2,13,industry,0.435792
+3,0,residential,0.545914
+3,1,residential,0.581776
+3,2,residential,0.533729
+3,3,residential,0.485682
+3,4,residential,0.058814
+3,9,industry,0.486522
+3,10,industry,0.450762
+3,11,industry,0.402714
+3,12,industry,0.354666
+3,13,industry,0.149235
+6,0,school,0.255146
+6,1,school,0.404004
+6,2,school,0.452064
+6,3,school,0.500124
+6,4,school,0.401574
+6,9,retail,0.646507
+6,10,retail,0.836542
+6,11,retail,0.884602
+6,12,retail,0.685165
+7,0,school,0.670362
+7,1,school,1.000000
+7,2,school,1.000000
+7,3,school,1.000000
+7,4,school,0.778447
+7,9,retail,0.772742
+7,10,retail,1.000000
+7,11,retail,1.000000
+7,12,retail,0.786309
+8,0,school,0.622295
+8,1,school,1.000000
+8,2,school,1.000000
+8,3,school,1.000000
+8,4,school,0.826514
+8,9,retail,0.724674
+8,10,retail,1.000000
+8,11,retail,1.000000
+8,12,retail,0.834376
+9,0,school,0.546081
+9,1,school,0.911642
+9,2,school,0.863568
+9,3,school,0.815495
+9,4,school,0.669291
+9,9,retail,0.558571
+9,10,retail,0.780390
+9,11,retail,0.732315
+9,12,retail,0.600948
+12,0,public services,0.141378
+12,1,public services,0.375553
+12,2,public services,0.423638
+12,3,public services,0.471723
+12,4,public services,0.070392
+12,9,train stations,0.406304
+12,10,train stations,0.808319
+12,11,train stations,0.856404
+12,12,train stations,0.904490
+12,13,train stations,0.444340
+13,0,public services,0.381905
+13,1,public services,1.000000
+13,2,public services,1.000000
+13,3,public services,1.000000
+13,4,public services,0.177146
+13,9,train stations,0.484276
+13,10,train stations,1.000000
+13,11,train stations,1.000000
+13,12,train stations,1.000000
+13,13,train stations,0.519660
+14,0,public services,0.333813
+14,1,public services,1.000000
+14,2,public services,1.000000
+14,3,public services,1.000000
+14,4,public services,0.225239
+14,9,train stations,0.436185
+14,10,train stations,1.000000
+14,11,train stations,1.000000
+14,12,train stations,1.000000
+14,13,train stations,0.567751
+15,0,public services,0.285720
+15,1,public services,1.000000
+15,2,public services,1.000000
+15,3,public services,1.000000
+15,4,public services,0.273331
+15,9,train stations,0.097318
+15,10,train stations,0.205798
+15,11,train stations,0.157700
+15,12,train stations,0.109602
+15,13,train stations,0.042286
+16,0,public services,0.069284
+16,1,public services,0.241525
+16,2,public services,0.193424
+16,3,public services,0.145324
+16,4,public services,0.034212
+18,0,leisure,0.039997
+18,1,leisure,0.347087
+18,2,leisure,0.395198
+18,3,leisure,0.443308
+18,4,leisure,0.427020
+19,0,leisure,0.093298
+19,1,leisure,1.000000
+19,2,leisure,1.000000
+19,3,leisure,1.000000
+19,4,leisure,0.910639
+20,0,leisure,0.045182
+20,1,leisure,1.000000
+20,2,leisure,1.000000
+20,3,leisure,1.000000
+20,4,leisure,0.958756
+21,0,leisure,0.004636
+21,1,leisure,0.665625
+21,2,leisure,0.619028
+21,3,leisure,0.570905
+21,4,leisure,0.519713
+21,5,leisure,0.000481

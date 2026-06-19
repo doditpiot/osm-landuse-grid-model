@@ -1,0 +1,8 @@
+landuse_type,polygon_count,grid_rows,coefficient_sum
+industry,1,23,14.716071
+leisure,1,21,12.040871
+public services,1,25,12.843608
+residential,1,20,12.040871
+retail,1,16,12.843140
+school,1,20,14.716607
+train stations,1,20,12.040433

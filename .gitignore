@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Generated outputs
+results/landuse_grid.txt
+results/landuse_summary.csv
+
+# Large local OSM extracts
+data/osm/*.osm
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+.DS_Store

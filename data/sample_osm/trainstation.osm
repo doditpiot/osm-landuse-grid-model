@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="sample">
+  <node id="601" lat="47.5120000" lon="6.7940000" />
+  <node id="602" lat="47.5120000" lon="6.7950000" />
+  <node id="603" lat="47.5129000" lon="6.7950000" />
+  <node id="604" lat="47.5129000" lon="6.7940000" />
+  <node id="605" lat="47.5120000" lon="6.7940000" />
+  <way id="7">
+    <nd ref="601" />
+    <nd ref="602" />
+    <nd ref="603" />
+    <nd ref="604" />
+    <nd ref="605" />
+    <tag k="landuse" v="train_stations" />
+  </way>
+</osm>

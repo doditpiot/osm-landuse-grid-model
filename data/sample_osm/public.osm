@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="sample">
+  <node id="201" lat="47.5100000" lon="6.7940000" />
+  <node id="202" lat="47.5100000" lon="6.7952000" />
+  <node id="203" lat="47.5108000" lon="6.7952000" />
+  <node id="204" lat="47.5108000" lon="6.7940000" />
+  <node id="205" lat="47.5100000" lon="6.7940000" />
+  <way id="3">
+    <nd ref="201" />
+    <nd ref="202" />
+    <nd ref="203" />
+    <nd ref="204" />
+    <nd ref="205" />
+    <tag k="landuse" v="public_services" />
+  </way>
+</osm>

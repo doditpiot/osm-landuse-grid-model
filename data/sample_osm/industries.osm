@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="sample">
+  <node id="401" lat="47.5120000" lon="6.7900000" />
+  <node id="402" lat="47.5120000" lon="6.7911000" />
+  <node id="403" lat="47.5130000" lon="6.7911000" />
+  <node id="404" lat="47.5130000" lon="6.7900000" />
+  <node id="405" lat="47.5120000" lon="6.7900000" />
+  <way id="5">
+    <nd ref="401" />
+    <nd ref="402" />
+    <nd ref="403" />
+    <nd ref="404" />
+    <nd ref="405" />
+    <tag k="landuse" v="industry" />
+  </way>
+</osm>
